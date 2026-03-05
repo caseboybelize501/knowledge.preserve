@@ -1,0 +1,30 @@
+{
+  "name": "knowledge.preserve",
+  "version": "0.1.0",
+  "description": "Infrastructure for preserving oral tradition and living knowledge",
+  "main": "src/main.py",
+  "scripts": {
+    "start": "python src/main.py",
+    "dev": "uvicorn src.main:app --reload --host 0.0.0.0 --port 8000",
+    "test": "pytest tests/"
+  },
+  "dependencies": {
+    "fastapi": "^0.104.1",
+    "uvicorn": "^0.24.0",
+    "pydantic": "^2.5.0",
+    "python-multipart": "^0.0.6",
+    "psycopg2-binary": "^2.9.7",
+    "neo4j": "^5.13.0",
+    "boto3": "^1.28.0",
+    "chromadb": "^0.4.22",
+    "sentence-transformers": "^2.2.2",
+    "faster-whisper": "^0.9.0",
+    "pyannote-audio": "^3.1.1",
+    "helsinki-nlp-opus-mt": "^1.0.0"
+  },
+  "devDependencies": {
+    "pytest": "^7.4.0",
+    "black": "^23.7.0",
+    "flake8": "^6.0.0"
+  }
+}
